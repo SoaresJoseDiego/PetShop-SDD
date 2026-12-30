@@ -147,9 +147,8 @@ conteúdo (CSP) inserida no HTML pelo build e cabeçalhos definidos na hospedage
 dependências comprometidas e exposição de dados do pedido. As regras estão em
 [contracts/page.md](./contracts/page.md).
 
-**Limite conhecido**: `style-src` permite estilos inline, porque os componentes podem criar estilos
-durante o uso. Scripts inline continuam bloqueados. Na implementação, a regra deve ser endurecida se o
-teste no navegador mostrar que não é necessária.
+**Estilos inline**: `style-src` também os bloqueia. O plano previa permiti-los, mas o teste no navegador,
+com menu, erros e pedido concluído, não mostrou nenhum bloqueio com a regra mais rígida.
 
 ## 11. Hospedagem
 

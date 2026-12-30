@@ -13,7 +13,7 @@ const weekdayNames = {
 const weekdays = Object.keys(weekdayNames) as Weekday[]
 
 const priceFormatter = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })
-const ratingFormatter = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 1 })
+const ratingFormatter = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 })
 const dateFormatter = new Intl.DateTimeFormat('pt-BR', {
   weekday: 'long',
   day: '2-digit',
@@ -46,7 +46,7 @@ export function formatDateWithWeekday(isoDate: string): string {
 }
 
 export function formatAddress({ address }: Pick<Business, 'address'>): string {
-  return `${address.street}, ${address.number}, ${address.district}, ${address.city} - ${address.state}, ${address.postalCode}`
+  return `${address.street}, ${address.number}, ${address.district}, ${address.city}/${address.state}, CEP ${address.postalCode}`
 }
 
 function formatDays(days: readonly Weekday[]): string {

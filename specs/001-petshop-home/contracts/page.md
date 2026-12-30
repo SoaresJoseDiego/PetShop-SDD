@@ -54,7 +54,7 @@ Variáveis `VITE_` ficam visíveis no navegador e nunca guardam segredos. O buil
 Política de conteúdo inserida no HTML pelo build, antes de qualquer recurso:
 
 ```text
-default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline';
+default-src 'none'; script-src 'self'; style-src 'self';
 img-src 'self' data:; font-src 'self'; connect-src 'self';
 form-action 'none'; base-uri 'none'
 ```

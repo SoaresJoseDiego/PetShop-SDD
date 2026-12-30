@@ -22,7 +22,7 @@ export function MobileNav({ business }: MobileNavProps) {
         <SheetHeader>
           <SheetTitle>Menu</SheetTitle>
         </SheetHeader>
-        <nav aria-label="Principal" className="overflow-y-auto px-4">
+        <nav aria-label="Principal" className="overflow-y-auto px-4 pt-2">
           <ul>
             {navigationItems.map(({ label, href }) => (
               <li key={href}>
@@ -39,7 +39,7 @@ export function MobileNav({ business }: MobileNavProps) {
           <WhatsappLink
             business={business}
             message={{ origin: 'general' }}
-            className="my-6 w-full"
+            className="my-6 w-full px-3 text-base"
           />
         </nav>
       </SheetContent>

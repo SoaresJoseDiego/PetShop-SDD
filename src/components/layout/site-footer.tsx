@@ -7,7 +7,7 @@ import { buildWhatsappUrl } from '@/lib/whatsapp'
 import type { Business } from '@/types/content'
 
 const linkStyles =
-  'inline-flex min-h-11 items-center underline underline-offset-4 hover:decoration-2'
+  'inline-flex min-h-11 min-w-11 items-center underline underline-offset-4 hover:decoration-2'
 
 type SiteFooterProps = {
   business: Business

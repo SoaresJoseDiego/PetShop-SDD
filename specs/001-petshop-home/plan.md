@@ -63,14 +63,14 @@ React, Vite, TypeScript, Tailwind CSS e shadcn/ui foram definidos pelo projeto. 
 
 | Dependência | Por que a plataforma não basta |
 | --- | --- |
-| `@base-ui/react`, `class-variance-authority`, `cn`, `tw-animate-css` | Usadas pelo código que o shadcn/ui gera |
+| `@base-ui/react`, `class-variance-authority`, `cn` | Usadas pelo código que o shadcn/ui gera |
 | `lucide-react` | Ícones consistentes; só os usados entram no build |
 | `@fontsource-variable/figtree` | Fonte no próprio site, sem terceiros |
 | `vite-imagetools`, `sharp` | Formatos e tamanhos de imagem gerados no build |
 | `oxlint` | Lint compatível com TypeScript 7, com regras de acessibilidade |
 | `prettier`, `prettier-plugin-tailwindcss` | Formatação e ordem de classes uniformes |
 
-A fonte Geist, que o shadcn/ui instala, é removida.
+A fonte Geist e os pacotes `shadcn` e `tw-animate-css`, que o CLI instala, são removidos por falta de uso.
 
 ## Project Structure
 
@@ -184,8 +184,7 @@ O menu não abre sem JavaScript. Nesse caso, a navegação do rodapé cobre a fu
 
 ### Componentes reutilizáveis
 
-- **`ui/`**: `button`, `card`, `badge`, `sheet`, `field`, `input` e `native-select`, com os apoios
-  `label` e `separator`. Podem ser adaptados aos tokens, mas não conhecem o petshop.
+- **`ui/`**: `button`, `card`, `sheet`, `field`, `input` e `native-select`, com o apoio `label`. Podem ser adaptados aos tokens, mas não conhecem o petshop.
 - **`shared/`**:
   - `section`: `section` semântica, largura, espaçamento, título e âncora
   - `whatsapp-link`: único componente que abre o WhatsApp
@@ -193,6 +192,7 @@ O menu não abre sem JavaScript. Nesse caso, a navegação do rodapé cobre a fu
   - `rating`: nota em texto, com estrelas decorativas
   - `opening-hours`: horários no contato e no rodapé
   - `demo-notice`: aviso de dado demonstrativo
+  - `price-tag`: preço em serviços e produtos
 - Um componente vai para `shared/` quando a segunda seção precisar dele.
 - Variações usam `variant`. Combinações de propriedades booleanas são evitadas.
 

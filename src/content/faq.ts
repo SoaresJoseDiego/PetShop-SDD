@@ -29,7 +29,7 @@ export const faq = [
     id: 'duracao',
     question: 'Quanto tempo demora?',
     answer:
-      'O banho leva de 60 a 90 minutos, e a tosa completa, de 90 a 150. Mandamos mensagem 15 minutos antes de terminar. Depois de pronto, seu animal pode esperar por você até 1 hora sem custo, dentro do nosso horário.',
+      'O banho leva de 60 a 90 minutos, e a tosa completa, de 90 a 150. Mandamos mensagem 15 minutos antes de terminar. Depois de pronto, seu animal espera por você até 1 hora sem custo, com a equipe, em um cercado da recepção.',
   },
   {
     id: 'cancelamento',
